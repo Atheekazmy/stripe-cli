@@ -6,3 +6,5 @@ coverage.txt
 /stripe-darwin
 /stripe-linux
 /stripe-windows.exe
+config.bat
+node_modules
